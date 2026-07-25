@@ -34,10 +34,4 @@ g++ main.cpp LinkedList.cpp -o QuizGame
 - C++
 
 
-## Author
-
-Name: Sankalp Rahul Manwar   And  Suraj V Budde
-
-Roll No.: 25CS35 And 25CS45
-
-Course:  B.Tech CSE Cyber Security
+##  For Collage Project Only
